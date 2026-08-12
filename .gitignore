@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+runs/
+outputs/
+models/*.pt
+.env
+.DS_Store
+report_images/
+testimages/
+last_report.html
+*_detections_cache.json
